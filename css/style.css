@@ -900,8 +900,8 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .zm2-stavka p { margin: 0; font-size: var(--fs-2); line-height: 1.55; color: var(--svetli-blagi); max-width: 34ch; }
 .zm2-ceka { margin: var(--s-5) 0 0; font-size: var(--fs-1); color: var(--zuta); }
 .zm2-foto { position: relative; margin: 0 var(--s-3) var(--s-3) 0; }
-.zm2-foto::before { content: ""; position: absolute; inset: var(--s-4) calc(var(--s-3) * -1) calc(var(--s-3) * -1) var(--s-4); background: var(--grafit-3); }
-.zm2-foto img { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 50%; border-top: 6px solid var(--zuta); }
+
+.zm2-foto img { position: relative; display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; filter: drop-shadow(0 22px 22px rgba(0,0,0,.5)); }
 .zm2-znacka {
   position: absolute; left: calc(var(--s-3) * -1); bottom: var(--s-5); z-index: 1; padding: var(--s-3) var(--s-4);
   background: var(--zuta); color: var(--grafit); font-family: var(--f-naslov); font-weight: 600; font-size: var(--fs-3); line-height: 1.05; text-transform: uppercase;
@@ -919,8 +919,6 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   /* slika levo, tekst desno: obrnuto od O nama, da se sekcije ne ponavljaju */
   .zm2-grid { grid-template-columns: minmax(0, 4.5fr) minmax(0, 7fr); column-gap: var(--s-7); }
   .zm2-foto { order: -1; margin: 0 0 0 var(--s-3); align-self: end; } /* donja ivica slike u ravni sa poslednjim redom teksta */
-  .zm2-foto::before { inset: var(--s-4) var(--s-4) calc(var(--s-3) * -1) calc(var(--s-3) * -1); }
-  .zm2-foto img { aspect-ratio: 1 / 1; }
   .zm2-znacka { left: auto; right: calc(var(--s-5) * -1); bottom: auto; top: calc(var(--s-4) * -1); } /* iznad gornje ivice, da ne pokriva mašinu */
 }
 @media (prefers-reduced-motion: reduce) { .zm2-ikona, .zm2-stavka h3::after { transition: none; } }
