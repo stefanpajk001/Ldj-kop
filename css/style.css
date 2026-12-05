@@ -919,7 +919,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   /* slika levo, tekst desno: obrnuto od O nama, da se sekcije ne ponavljaju */
   .zm2-grid { grid-template-columns: minmax(0, 4.5fr) minmax(0, 7fr); column-gap: var(--s-7); }
   .zm2-foto { order: -1; margin: 0 0 0 var(--s-3); align-self: end; } /* donja ivica slike u ravni sa poslednjim redom teksta */
-  .zm2-znacka { left: auto; right: calc(var(--s-5) * -1); bottom: auto; top: calc(var(--s-4) * -1); } /* iznad gornje ivice, da ne pokriva mašinu */
+  .zm2-znacka { left: auto; right: calc(var(--s-5) * -1); top: auto; bottom: calc(var(--s-6) * -1); } /* ispod, uz gusenice */
 }
 @media (prefers-reduced-motion: reduce) { .zm2-ikona, .zm2-stavka h3::after { transition: none; } }
 
